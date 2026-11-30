@@ -171,7 +171,7 @@
         font-weight="700"
         fill="#F3F4F6"
         text-anchor="start">
-        126
+        127
     </text>
     
     <rect
@@ -321,7 +321,7 @@
         font-weight="700"
         fill="#F3F4F6"
         text-anchor="start">
-        11
+        12
     </text>
     
     <rect
@@ -454,7 +454,7 @@
         font-weight="700"
         fill="#F3F4F6"
         text-anchor="middle">
-        135
+        137
     </text>
     
     <text
@@ -496,7 +496,7 @@
         fill="none"
         stroke="#10B981"
         stroke-width="24"
-        stroke-dasharray="258.4863652794765 212.75253274552352"
+        stroke-dasharray="274.1301448968723 197.10875312812772"
         stroke-dashoffset="0"
         transform="rotate(-90 715 430)"/>
     
@@ -507,8 +507,8 @@
         fill="none"
         stroke="#14B8A6"
         stroke-width="24"
-        stroke-dasharray="148.40822028391642 322.8306777410836"
-        stroke-dashoffset="-258.4863652794765"
+        stroke-dasharray="136.97085884255634 334.26803918244366"
+        stroke-dashoffset="-274.1301448968723"
         transform="rotate(-90 715 430)"/>
     
     <circle
@@ -518,8 +518,8 @@
         fill="none"
         stroke="#3B82F6"
         stroke-width="24"
-        stroke-dasharray="33.541229466963856 437.6976685580362"
-        stroke-dashoffset="-406.8945855633929"
+        stroke-dasharray="30.98094533044005 440.25795269456"
+        stroke-dashoffset="-411.1010037394286"
         transform="rotate(-90 715 430)"/>
     
     <circle
@@ -529,8 +529,8 @@
         fill="none"
         stroke="#A855F7"
         stroke-width="24"
-        stroke-dasharray="20.375239890888807 450.86365813411123"
-        stroke-dashoffset="-440.43581503035676"
+        stroke-dasharray="19.532747390930982 451.70615063406905"
+        stroke-dashoffset="-442.08194906986864"
         transform="rotate(-90 715 430)"/>
     
     <circle
@@ -540,8 +540,8 @@
         fill="none"
         stroke="#F59E0B"
         stroke-width="24"
-        stroke-dasharray="9.743519449467062 461.495378575533"
-        stroke-dashoffset="-460.81105492124556"
+        stroke-dasharray="8.992616612405321 462.2462814125947"
+        stroke-dashoffset="-461.6146964607996"
         transform="rotate(-90 715 430)"/>
     
 <circle
@@ -575,7 +575,7 @@
         font-weight="600"
         fill="#10B981"
         text-anchor="end">
-        54.9%
+        58.2%
     </text>
     
     <circle
@@ -603,7 +603,7 @@
         font-weight="600"
         fill="#10B981"
         text-anchor="end">
-        31.5%
+        29.1%
     </text>
     
     <circle
@@ -631,7 +631,7 @@
         font-weight="600"
         fill="#10B981"
         text-anchor="end">
-        7.1%
+        6.6%
     </text>
     
     <circle
@@ -659,7 +659,7 @@
         font-weight="600"
         fill="#10B981"
         text-anchor="end">
-        4.3%
+        4.1%
     </text>
     
     <circle
@@ -687,7 +687,7 @@
         font-weight="600"
         fill="#10B981"
         text-anchor="end">
-        2.1%
+        1.9%
     </text>
     
     <rect
@@ -1233,19 +1233,19 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.08"/>
-    
-    <rect
-        x="177"
-        y="699"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
         opacity="0.25"/>
     
     <rect
         x="177"
+        y="699"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="0.08"/>
+    
+    <rect
+        x="177"
         y="713"
         width="11"
         height="11"
@@ -1823,15 +1823,6 @@
     <rect
         x="303"
         y="727"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
-        opacity="0.08"/>
-    
-    <rect
-        x="303"
-        y="741"
         width="11"
         height="11"
         rx="2"
@@ -1840,7 +1831,7 @@
     
     <rect
         x="303"
-        y="755"
+        y="741"
         width="11"
         height="11"
         rx="2"
@@ -1849,6 +1840,15 @@
     
     <rect
         x="303"
+        y="755"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="0.08"/>
+    
+    <rect
+        x="303"
         y="769"
         width="11"
         height="11"
@@ -2750,15 +2750,6 @@
     <rect
         x="513"
         y="699"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
-        opacity="0.08"/>
-    
-    <rect
-        x="513"
-        y="713"
         width="11"
         height="11"
         rx="2"
@@ -2767,6 +2758,15 @@
     
     <rect
         x="513"
+        y="713"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="0.08"/>
+    
+    <rect
+        x="513"
         y="727"
         width="11"
         height="11"
@@ -2853,7 +2853,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.08"/>
+        opacity="0.25"/>
     
     <rect
         x="527"
@@ -2867,15 +2867,6 @@
     <rect
         x="541"
         y="685"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
-        opacity="0.25"/>
-    
-    <rect
-        x="541"
-        y="699"
         width="11"
         height="11"
         rx="2"
@@ -2884,7 +2875,7 @@
     
     <rect
         x="541"
-        y="713"
+        y="699"
         width="11"
         height="11"
         rx="2"
@@ -2893,12 +2884,21 @@
     
     <rect
         x="541"
-        y="727"
+        y="713"
         width="11"
         height="11"
         rx="2"
         fill="#10B981"
         opacity="0.08"/>
+    
+    <rect
+        x="541"
+        y="727"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="0.25"/>
     
     <rect
         x="541"
@@ -2916,20 +2916,11 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.25"/>
+        opacity="0.08"/>
     
     <rect
         x="541"
         y="769"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
-        opacity="0.08"/>
-    
-    <rect
-        x="555"
-        y="685"
         width="11"
         height="11"
         rx="2"
@@ -2938,12 +2929,21 @@
     
     <rect
         x="555"
-        y="699"
+        y="685"
         width="11"
         height="11"
         rx="2"
         fill="#10B981"
         opacity="0.25"/>
+    
+    <rect
+        x="555"
+        y="699"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="1"/>
     
     <rect
         x="555"
@@ -2970,7 +2970,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="1"/>
+        opacity="0.45"/>
     
     <rect
         x="555"
@@ -2988,7 +2988,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.45"/>
+        opacity="0.08"/>
     
     <rect
         x="569"
@@ -2997,7 +2997,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.08"/>
+        opacity="0.25"/>
     
     <rect
         x="569"
@@ -3006,7 +3006,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.25"/>
+        opacity="0.08"/>
     
     <rect
         x="569"
@@ -3024,7 +3024,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.08"/>
+        opacity="0.25"/>
     
     <rect
         x="569"
@@ -3042,7 +3042,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.25"/>
+        opacity="0.08"/>
     
     <rect
         x="569"
@@ -3069,7 +3069,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.08"/>
+        opacity="0.25"/>
     
     <rect
         x="583"
@@ -3078,7 +3078,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.25"/>
+        opacity="0.08"/>
     
     <rect
         x="583"
@@ -3114,7 +3114,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.08"/>
+        opacity="0.25"/>
     
     <rect
         x="597"
@@ -3123,7 +3123,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.25"/>
+        opacity="0.08"/>
     
     <rect
         x="597"
@@ -3146,15 +3146,6 @@
     <rect
         x="597"
         y="727"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
-        opacity="0.08"/>
-    
-    <rect
-        x="597"
-        y="741"
         width="11"
         height="11"
         rx="2"
@@ -3163,7 +3154,7 @@
     
     <rect
         x="597"
-        y="755"
+        y="741"
         width="11"
         height="11"
         rx="2"
@@ -3172,7 +3163,7 @@
     
     <rect
         x="597"
-        y="769"
+        y="755"
         width="11"
         height="11"
         rx="2"
@@ -3180,6 +3171,15 @@
         opacity="0.7"/>
     
     <rect
+        x="597"
+        y="769"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="0.25"/>
+    
+    <rect
         x="611"
         y="685"
         width="11"
@@ -3195,7 +3195,7 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.25"/>
+        opacity="0.08"/>
     
     <rect
         x="611"
@@ -3362,15 +3362,6 @@
     <rect
         x="639"
         y="769"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
-        opacity="0.08"/>
-    
-    <rect
-        x="653"
-        y="685"
         width="11"
         height="11"
         rx="2"
@@ -3379,6 +3370,15 @@
     
     <rect
         x="653"
+        y="685"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="0.08"/>
+    
+    <rect
+        x="653"
         y="699"
         width="11"
         height="11"
@@ -3560,15 +3560,6 @@
     <rect
         x="695"
         y="685"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
-        opacity="0.08"/>
-    
-    <rect
-        x="695"
-        y="699"
         width="11"
         height="11"
         rx="2"
@@ -3577,6 +3568,15 @@
     
     <rect
         x="695"
+        y="699"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="0.08"/>
+    
+    <rect
+        x="695"
         y="713"
         width="11"
         height="11"
@@ -3933,20 +3933,11 @@
         height="11"
         rx="2"
         fill="#10B981"
-        opacity="0.08"/>
+        opacity="0.25"/>
     
     <rect
         x="779"
         y="685"
-        width="11"
-        height="11"
-        rx="2"
-        fill="#10B981"
-        opacity="0.25"/>
-    
-    <rect
-        x="779"
-        y="699"
         width="11"
         height="11"
         rx="2"
@@ -3955,12 +3946,21 @@
     
     <rect
         x="779"
-        y="713"
+        y="699"
         width="11"
         height="11"
         rx="2"
         fill="#10B981"
         opacity="1"/>
+    
+    <rect
+        x="779"
+        y="713"
+        width="11"
+        height="11"
+        rx="2"
+        fill="#10B981"
+        opacity="0.25"/>
     
     <rect
         x="779"
